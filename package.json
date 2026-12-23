@@ -1,6 +1,6 @@
 {
   "name": "@themislib/react",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "publishConfig": { "access": "public" },
   "description": "React (Preact signals) store adapter for @themislib/core.",
   "keywords": ["react", "redux", "saga", "state-management", "signals"],
@@ -13,14 +13,14 @@
     ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
     "./*": { "types": "./dist/*.d.ts", "default": "./dist/*.js" }
   },
-  "files": ["dist", "skills", "eslint-plugins", "README.md"],
+  "files": ["dist", "skills", "eslint-plugins", "README.md", "CHANGELOG.md"],
   "scripts": {
     "build": "vite build",
     "prepack": "npm run build",
     "test": "vitest run"
   },
   "dependencies": {
-    "@themislib/core": "^0.4.0",
+    "@themislib/core": "^0.4.1",
     "kefir": "^3.8.8",
     "typed-redux-saga": "^1.5.0"
   },
