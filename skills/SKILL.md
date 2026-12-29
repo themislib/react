@@ -15,9 +15,9 @@ sources:
   - ./selector-lifecycle/SKILL.md
   - ./selector-scheduling/SKILL.md
   - ./migration/SKILL.md
-  - "@themislib/themis/README.md"
-  - "@themislib/themis/docs/SELECTORS.md"
-  - "@themislib/themis/react-store"
+  - "@themislib/core/README.md"
+  - "@themislib/core/docs/SELECTORS.md"
+  - "@themislib/react"
 triggers:
   - ReactStore
   - react-store import
@@ -38,7 +38,7 @@ triggers:
 
 Use this root for React-specific `themis` work when the touched app or
 code path has React evidence: React components/hooks, JSX/TSX UI, imports from
-`react`, `ReactStore` from `@themislib/themis/react-store`, or Preact React signal
+`react`, `ReactStore` from `@themislib/react`, or Preact React signal
 selector consumption. Generic Redux/redux-saga guidance remains in `../core/`.
 
 ## React Store family rule
@@ -68,7 +68,7 @@ owns runtime bootstrap. Adoption of existing state uses the migration
 
 ## Routing rules
 
-- Use `ReactStore` only from `@themislib/themis/react-store`.
+- Use `ReactStore` only from `@themislib/react`.
 - Create production app-local React selectors through the configured
   `ReactStore` instance: `reactStore.createSelector(...)`.
 - Signal-first consumers and necessary plain-value fallbacks follow
@@ -87,8 +87,8 @@ selector call modes and scheduling, Store lifecycle, and migration in full.
 ## Verification cues
 
 - Examples import package APIs only from public subpaths such as
-  `@themislib/themis/react-store`, `@themislib/themis/saga`, and
-  `@themislib/themis/types`.
+  `@themislib/react`, `@themislib/core/saga`, and
+  `@themislib/core/types`.
 - React guidance states that direct selector calls returning signals are preferred
   for React consumers, while `.useValue(...args)` returns plain `R` only as a necessary
   hook/plain-value fallback.
