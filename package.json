@@ -1,6 +1,6 @@
 {
   "name": "@themislib/react",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "publishConfig": { "access": "public" },
   "description": "React (Preact signals) store adapter for @themislib/core.",
   "keywords": ["react", "redux", "saga", "state-management", "signals"],
